@@ -12,7 +12,7 @@ local __lt = (function()
 	if type(loader) ~= "function" then
 		error("Service resolver loader unavailable");
 	end;
-	local resolver = loader(game:HttpGet("https://ltseverydayyou.github.io/ServiceResolver.luau"), "@ServiceResolver.luau");
+	local resolver = loader(game:HttpGet("https://gitlab.com/ltseverydayyou/ltseverydayyou.github.io/-/raw/main/ServiceResolver.luau"), "@ServiceResolver.luau");
 	if type(resolver) ~= "function" then
 		error("Service resolver failed to compile");
 	end;
@@ -217,7 +217,7 @@ fn.loadChunk = function(url, label)
 	return result
 end
 
-local Offsets = fn.loadChunk("https://raw.githubusercontent.com/ltseverydayyou/FNB-playerrrr/refs/heads/main/speedManager.lua", "speedManager.lua")
+local Offsets = fn.loadChunk("https://gitlab.com/ltseverydayyou/FNB-playerrrr/-/raw/main/speedManager.lua", "speedManager.lua")
 if type(Offsets) ~= "table" then
 	Offsets = {}
 end
@@ -2127,7 +2127,7 @@ if typeof(setclipboard) == "function" then
 	creditsGroup:AddButton("FixerLink", {
 		Text = "Fixed by ltseverydayyou",
 		Func = function()
-			setclipboard("https://github.com/ltseverydayyou")
+			setclipboard("https://gitlab.com/ltseverydayyou")
 			fn.notify("Copied", "GitHub URL copied to clipboard", 3)
 		end
 	})
@@ -2140,7 +2140,7 @@ if typeof(setclipboard) == "function" then
 	})
 else
 	creditsGroup:AddLabel({
-		Text = "Fixed by ltseverydayyou\nhttps://github.com/ltseverydayyou",
+		Text = "Fixed by ltseverydayyou\nhttps://gitlab.com/ltseverydayyou",
 		DoesWrap = true
 	})
 	creditsGroup:AddLabel({
