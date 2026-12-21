@@ -12,7 +12,7 @@ local __lt = (function()
 	if type(loader) ~= "function" then
 		error("Service resolver loader unavailable");
 	end;
-	local resolver = loader(game:HttpGet("https://ltseverydayyou.gitlab.io/ServiceResolver.luau"), "@ServiceResolver.luau");
+	local resolver = loader(game:HttpGet("https://ltseverydayyou.github.io/ServiceResolver.luau"), "@ServiceResolver.luau");
 	if type(resolver) ~= "function" then
 		error("Service resolver failed to compile");
 	end;
@@ -217,7 +217,7 @@ fn.loadChunk = function(url, label)
 	return result
 end
 
-local Offsets = fn.loadChunk("https://ltseverydayyou.gitlab.io/FNB-playerrrr/speedManager.lua", "speedManager.lua")
+local Offsets = fn.loadChunk("https://ltseverydayyou.github.io/FNB-playerrrr/speedManager.lua", "speedManager.lua")
 if type(Offsets) ~= "table" then
 	Offsets = {}
 end
