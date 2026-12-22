@@ -2127,7 +2127,7 @@ if typeof(setclipboard) == "function" then
 	creditsGroup:AddButton("FixerLink", {
 		Text = "Fixed by ltseverydayyou",
 		Func = function()
-			setclipboard("https://gitlab.com/ltseverydayyou")
+			setclipboard("https://github.com/ltseverydayyou")
 			fn.notify("Copied", "GitHub URL copied to clipboard", 3)
 		end
 	})
@@ -2140,7 +2140,7 @@ if typeof(setclipboard) == "function" then
 	})
 else
 	creditsGroup:AddLabel({
-		Text = "Fixed by ltseverydayyou\nhttps://gitlab.com/ltseverydayyou",
+		Text = "Fixed by ltseverydayyou\nhttps://github.com/ltseverydayyou",
 		DoesWrap = true
 	})
 	creditsGroup:AddLabel({
